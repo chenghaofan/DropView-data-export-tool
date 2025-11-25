@@ -56,3 +56,7 @@ Behavior highlights:
 - Auto-detects disk (`MXN001_1#...`) and ring (`MXN001_2#...`) channels, prepends `DISK_`/`RING_` to their filenames, and copies the last complete cycle per label into `processed_data/last_cycle`.
 
 Tip: Run `convert_mt_to_csv.py` first if your data is still in MTLa/MTC/MTCD form, then feed the generated CSVs to `batch_CV_extractor_CF_v3-dv.py` to split channels and isolate the final cycle automatically.
+
+---
+
+_These tools were developed with coding assistance from the Codex GPT-5 agent._
